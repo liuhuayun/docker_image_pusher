@@ -1,5 +1,5 @@
-
-apify/actor-node-playwright:22-beta-slim
+monstersmart/playwright:v1.60.0-noble-just-chromium
+# apify/actor-node-playwright:22-beta-slim
 # hsn0918/kubernetes-mcp:609fa85
 # bradleylzh/landppt:latest
 # chrislusf/seaweedfs:latest
